@@ -10,7 +10,7 @@
 
 <h1>Privacy Policy for NiosPDF (iOS and iPadOS)</h1>
 <p class="meta">Bundle identifier: <code>com.niospdf.app</code><br>
-Last updated: 28 November 2026<br>
+Last updated: 3 December 2026<br>
 Other platforms: <a href="privacy-android.html">Android</a> &middot; <a href="privacy-desktop.html">Windows and Mac</a></p>
 
 <p>NiosPDF ("the app"), made by Siddharth Pattnaik, is a PDF viewer and editor for iPhone and
@@ -20,8 +20,8 @@ documents or prompts to a hosted AI service.</p>
 
 <h2>1. Information we collect</h2>
 <p>We do not automatically collect personal information or receive your documents, usage history,
-AI questions or answers. We do not operate an app backend. Network downloads and services you
-choose to use are explained below.</p>
+AI questions or answers. We do not operate an app backend. Network downloads, the update check
+at launch (section 7) and services you choose to use are explained below.</p>
 <p><strong>Support reports.</strong> Settings offers Email and Share log actions for the local
 crash log (section 3). Email opens
 a draft to support@spattnaik.in with system information and the newest part of the log in the
@@ -77,8 +77,9 @@ key that stays on this device, so a backup restored to a different device cannot
   <li><strong>Files you select</strong> &mdash; the Files picker or share sheet grants access to the
       documents you choose. The app may keep that access to reopen a document and save edits back
       to it. It has no access to the rest of your files.</li>
-  <li><strong>Network</strong> &mdash; used only for downloads you start: AI models (section 5) and,
-      through iOS, translation languages (section 6). Document work needs no connection.</li>
+  <li><strong>Network</strong> &mdash; used for downloads you start: AI models (section 5) and,
+      through iOS, translation languages (section 6), and for one check for a newer version of the
+      app when it starts (section 7). Document work needs no connection.</li>
 </ul>
 
 <h2>5. AI assistant (optional, local only)</h2>
@@ -136,6 +137,15 @@ governed by <a href="https://www.apple.com/legal/privacy/">Apple's privacy polic
 consent to share diagnostics with developers in iOS Settings, or send feedback through TestFlight,
 Apple may provide us with crash reports and the feedback you send; these come from Apple, not from
 code in the app.</p>
+<p><strong>Update check.</strong> Once each time the app starts, it asks Apple's public App Store
+lookup service (<code>itunes.apple.com</code>) over HTTPS whether a newer version of NiosPDF is
+available. The request contains only the app's bundle identifier (<code>com.niospdf.app</code>);
+it carries no document content, account, cookie or identifier for you or your device. Apple
+receives your IP address and ordinary request information under
+<a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>. The answer is used only
+to decide whether to show an "Update available" message, and is not stored or sent to us. If you
+choose Update now, the app opens its App Store page, where you install the update. Without a
+connection the check does nothing.</p>
 
 <h2>8. Children's privacy</h2>
 <p>NiosPDF is a general-purpose productivity tool and is not directed at children under 13. We do
