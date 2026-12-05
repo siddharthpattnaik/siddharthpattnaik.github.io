@@ -21,9 +21,10 @@ trafficindia/          Traffic India: Escape the Jam (game with ads and purchase
   privacy-android.html
   privacy-ios.html     written ahead of the iOS release: re-check against the build before submitting
   terms.html           terms of use, shared by both platforms
-picjodo/               PicJodo: Photo Collage Maker (Android only; on-device editor with ads and a one-time purchase)
+picjodo/               PicJodo: Photo Collage Maker (Android and iOS; on-device editor with ads and a one-time purchase)
   privacy-android.html
-  terms.html           terms of use
+  privacy-ios.html     written ahead of the iOS release: re-check against the build before submitting
+  terms.html           terms of use, shared by both platforms
 notificationdomino/    Notification Domino (Android and iOS; offline puzzle game with ads and one Remove Ads purchase; no cloud save)
   privacy-android.html written ahead of release: re-check against the final build before submitting
   privacy-ios.html     written ahead of the iOS release: re-check against the build before submitting
