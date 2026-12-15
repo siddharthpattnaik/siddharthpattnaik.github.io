@@ -3,17 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy Policy — NiosPDF for Windows and Mac</title>
+<title>Privacy Policy — NiosPDF for Windows</title>
 <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
 
-<h1>Privacy Policy for NiosPDF (Windows and Mac)</h1>
+<h1>Privacy Policy for NiosPDF (Windows)</h1>
 <p class="meta">Package identity: <code>SiddharthPattnaik.NiosPDF</code><br>
-Last updated: 4 October 2026<br>
+Last updated: 15 December 2026<br>
 Other platforms: <a href="privacy-android.html">Android</a> &middot; <a href="privacy-ios.html">iOS</a></p>
 
-<p>NiosPDF ("the app") is a PDF viewer and editor for Windows and macOS. This policy explains what
+<p>NiosPDF ("the app") is a PDF viewer and editor for Windows that also opens and edits Word and
+Excel files and shows PowerPoint presentations. This policy explains what
 the app does and does not do with your information. In short: <strong>NiosPDF does not collect,
 transmit, or sell your personal data, and your documents never leave your computer</strong> — unless
 you choose to connect the optional AI assistant to an AI server of your own (see section 6).</p>
@@ -32,9 +33,17 @@ as long as that takes.</p>
 
 <h2>2. Your documents and files</h2>
 <p>Every operation — viewing, editing, merging, splitting, annotating, filling and signing forms,
-compressing, converting between PDF and Office formats, and optical character recognition (OCR) —
-is performed entirely <strong>on your computer</strong>. Your documents are never uploaded to us or
-to any third party.</p>
+compressing, converting between PDF and Office formats, optical character recognition (OCR), and
+opening and editing Word, Excel and PowerPoint files — is performed entirely <strong>on your
+computer</strong>. Your documents are never uploaded to us or to any third party.</p>
+<p><strong>Word, Excel and PowerPoint files.</strong> A Word or Excel file is edited where
+it is: it is not copied into the app or added to its library, and saving it writes the new version
+beside the original and replaces the original only once that version is complete. A PowerPoint
+presentation is shown from a PDF the app makes of it in its own working folder, and an OpenDocument
+file (<code>.odt</code>, <code>.ods</code>) is edited as a copy there; the original is not changed.
+Those working copies are deleted when you close the tab, or at the app's next start. A PDF made from
+an Office file is added to the library only if you ask. The app never runs macros or other code
+contained in an Office file.</p>
 
 <h2>3. Data stored on your computer</h2>
 <p>The app stores the following locally, in its own application data folder, so that it can work
@@ -42,6 +51,11 @@ between sessions. This data stays on your computer and is removed when you unins
 delete that folder:</p>
 <ul>
   <li>A library index of documents you have opened, including file names, paths, page counts and thumbnails.</li>
+  <li>A list of the Word, Excel and PowerPoint files you opened recently (up to 50, plus any you
+      starred): each file's location, size and when you last opened it, and, if you chose to trust
+      one in Protected View, its size and modification time when you did. The files' contents are
+      not kept. You can remove an entry or clear the list in the app; removing an entry never
+      deletes the file.</li>
   <li>A text search index built from documents you choose to index, so search works offline.</li>
   <li>Signatures and form-filling profile details (for example a name, address or email) that
       <em>you</em> choose to save for reuse when filling and signing documents.</li>
@@ -59,7 +73,8 @@ delete that folder:</p>
 </ul>
 
 <h2>4. Network use</h2>
-<p>NiosPDF is offline by design. It makes no network request while you view or edit a document,
+<p>NiosPDF is offline by design. It makes no network request while you view or edit a document —
+a PDF, a Word document, a spreadsheet or a presentation —
 and it performs no background communication, update check or usage reporting. The app contacts the
 network only in the situations below, every one of which you start:</p>
 <ul>
@@ -76,11 +91,10 @@ network only in the situations below, every one of which you start:</p>
       model) or CompendiumLabs (bge-small-en-v1.5, the Lite smart document search model). The
       request contains nothing but the file's address; Hugging Face
       receives your IP address and handles it under the
-      <a href="https://huggingface.co/privacy">Hugging Face privacy policy</a>. Offline models are
-      available on Windows.</li>
+      <a href="https://huggingface.co/privacy">Hugging Face privacy policy</a>.</li>
   <li><strong>Your own AI server, if you configure one.</strong> The text of the documents you ask
       about, and your questions, are sent to the AI service whose address you entered (section 6).</li>
-  <li><strong>Checking for an update (Windows, Microsoft Store version).</strong> When the app starts, it asks
+  <li><strong>Checking for an update (Microsoft Store version).</strong> When the app starts, it asks
       the Microsoft Store whether a newer version is available and, if so, offers to install it. This is
       done by the Microsoft Store through the operating system, not by a server of ours; NiosPDF sends
       no document content, identifier or personal data, and receives only whether an update exists.
@@ -92,9 +106,8 @@ network only in the situations below, every one of which you start:</p>
 </ul>
 
 <h2>5. OCR and text recognition</h2>
-<p>Text recognition runs entirely on your machine. On Windows the app uses the operating system's
-built-in <strong>Windows Media OCR</strong>; on macOS it uses Apple's built-in <strong>Vision</strong>
-framework; and optionally it uses <strong>Tesseract</strong>, an open-source engine bundled with the
+<p>Text recognition runs entirely on your machine. The app uses the operating system's built-in
+<strong>Windows Media OCR</strong>, and optionally <strong>Tesseract</strong>, an open-source engine bundled with the
 app. Page images and recognised text are never sent off the device by NiosPDF. The only network
 activity related to OCR is the language-pack download described in section 4.</p>
 
@@ -104,11 +117,11 @@ it with page references, suggest next steps, and explain, simplify or translate 
 <strong>off by default</strong>, and nothing about it runs, downloads or is sent anywhere until you
 turn it on in Settings.</p>
 <ul>
-  <li><strong>Offline models (Windows).</strong> The assistant runs an AI model entirely on your
+  <li><strong>Offline models.</strong> The assistant runs an AI model entirely on your
       computer. No model is included in the app; the one you choose is downloaded once, as described
       in section 4. After that, every summary, answer and suggestion is produced on your computer;
       your documents, questions and answers are not sent to us or to anyone else.</li>
-  <li><strong>Your own AI server (Windows and Mac).</strong> Instead of an offline model you may enter
+  <li><strong>Your own AI server.</strong> Instead of an offline model you may enter
       the address and API key of an AI service of your choosing (for example OpenAI, or Ollama or
       LM Studio running on your own machine). If you do, the text of the documents you ask about and
       your questions are sent to <em>that</em> service — over HTTPS, or to your own computer — which
@@ -132,16 +145,28 @@ turn it on in Settings.</p>
 </ul>
 
 <h2>7. Third-party components</h2>
-<p>The app bundles PDF, document-conversion and UI libraries — including Syncfusion, PdfPig,
+<p>The app bundles PDF, document-conversion, Word and spreadsheet editing and UI libraries —
+including Syncfusion, PdfPig,
 PDFsharp, Tesseract and the llama.cpp inference engine — all of which run locally and perform no network communication of their
 own.</p>
 
 <h2>8. Files, printing and sharing</h2>
 <ul>
   <li><strong>File access.</strong> The app reads only the documents you explicitly open, import or
-      drag into it. It does not scan or index your drive on its own.</li>
-  <li><strong>File associations.</strong> On Windows you may choose to let NiosPDF open PDF files by
-      default. This registers the app with the operating system and involves no data collection.</li>
+      drag into it. It does not scan or index your drive on its own. It writes to a Word or Excel
+      file only when you save it.</li>
+  <li><strong>Protected View.</strong> PDFs and Office files that came from the internet,
+      a network share or your Downloads folder can open read-only until you trust them. The app
+      decides this from the mark Windows itself puts on downloaded files and from the file's
+      location; it sends nothing anywhere to decide.</li>
+  <li><strong>File associations and default apps.</strong> You may choose to offer NiosPDF in
+      Windows' "Open with" list for PDFs and, separately, for Word, Excel and PowerPoint files, and
+      to make it the app that opens them by default. The app writes these registrations to your own
+      user account's Windows settings only when you ask, and removes them when you turn them off;
+      the copy installed from the Microsoft Store declares them in its package instead. Which app
+      opens a file by default is chosen by you in Windows Settings: NiosPDF only reads that choice,
+      on your computer, to show whether it is the default, and opens Settings at the right page.
+      None of this involves any data collection.</li>
   <li><strong>Printing.</strong> Printing hands the document to your operating system's print
       system and the printer you select. NiosPDF sends nothing elsewhere.</li>
   <li><strong>Sharing and export.</strong> If you export or share a file to another application,
@@ -149,11 +174,10 @@ own.</p>
 </ul>
 
 <h2>9. Store distribution</h2>
-<p>If you installed NiosPDF from the Microsoft Store or the Mac App Store, that store operates its
-own account, purchase and diagnostic systems, governed by
-<a href="https://privacy.microsoft.com/privacystatement">Microsoft's privacy statement</a> or
-<a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a> respectively. NiosPDF does
-not receive any of that data.</p>
+<p>If you installed NiosPDF from the Microsoft Store, the Store operates its own account, purchase
+and diagnostic systems, governed by
+<a href="https://privacy.microsoft.com/privacystatement">Microsoft's privacy statement</a>. NiosPDF
+does not receive any of that data.</p>
 
 <h2>10. Children's privacy</h2>
 <p>NiosPDF is a general-purpose productivity tool and is not directed at children under 13. Because
@@ -173,7 +197,8 @@ for us to delete on your behalf.</p>
 <h2>13. Security</h2>
 <p>App data is stored in your user account's application data folder, protected by your operating
 system's normal file permissions. Password-protected PDFs remain protected; passwords you enter are
-used only to open the document in memory and are not saved unless you choose to. Note that data in
+used only to open the document in memory and are not saved unless you choose to. The app does not
+run macros or other code embedded in Word, Excel or PowerPoint files. Note that data in
 a per-user folder is readable by anyone with administrative access to that computer, so treat a
 shared machine accordingly.</p>
 
