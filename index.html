@@ -4,250 +4,144 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Siddharth Pattnaik — Apps</title>
-<meta name="description" content="Apps by Siddharth Pattnaik: NiosPDF and Traffic India: Escape the Jam.">
+<meta name="description" content="Apps by Siddharth Pattnaik: NiosPDF, an offline PDF workspace, and Traffic India: Escape the Jam, a traffic puzzle game.">
+<link rel="canonical" href="https://siddharthpattnaik.github.io/">
 <meta property="og:title" content="Siddharth Pattnaik — Apps">
-<meta property="og:description" content="NiosPDF, an offline PDF workstation, and Traffic India: Escape the Jam, a traffic puzzle game.">
-<meta property="og:image" content="https://siddharthpattnaik.github.io/img/niospdf/trailer.webp">
+<meta property="og:description" content="Apps by Siddharth Pattnaik: NiosPDF, an offline PDF workspace, and Traffic India: Escape the Jam, a traffic puzzle game.">
+<meta property="og:image" content="https://siddharthpattnaik.github.io/img/niospdf/og.jpg">
+<meta property="og:url" content="https://siddharthpattnaik.github.io/">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#f5f6fa" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0e1016" media="(prefers-color-scheme: dark)">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#06070b">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2316181d'/%3E%3Ctext x='32' y='42' font-family='system-ui,sans-serif' font-size='26' font-weight='700' fill='%23fff' text-anchor='middle'%3ESP%3C/text%3E%3C/svg%3E">
-<style>
-  :root {
-    color-scheme: light dark;
-    --bg: #f5f6fa; --card: #ffffff; --text: #14161c; --muted: #5a6272;
-    --border: #e3e6ee; --chip: #eef0f5; --shadow: 0 1px 2px rgba(16,24,40,.05), 0 12px 32px -12px rgba(16,24,40,.14);
-    --hero-glow: rgba(110, 86, 255, .14);
-  }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --bg: #0e1016; --card: #161922; --text: #eceef3; --muted: #9aa2b1;
-      --border: #262a36; --chip: #20242f; --shadow: 0 1px 2px rgba(0,0,0,.4), 0 16px 40px -16px rgba(0,0,0,.6);
-      --hero-glow: rgba(124, 104, 255, .22);
-    }
-  }
-  * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
-  body {
-    margin: 0; background: var(--bg); color: var(--text);
-    font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-    -webkit-font-smoothing: antialiased;
-  }
-  a { color: inherit; }
-  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 16px; }
-
-  /* Hero */
-  .hero {
-    padding: 72px 0 40px;
-    background: radial-gradient(60% 120% at 15% 0%, var(--hero-glow), transparent 70%);
-  }
-  .hero h1 { font-size: clamp(2rem, 5vw, 2.9rem); line-height: 1.1; margin: 0 0 10px; letter-spacing: -0.025em; }
-  .hero p { margin: 0; color: var(--muted); font-size: 1.1rem; max-width: 34rem; }
-  .jump { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
-  .jump a {
-    display: inline-flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 600;
-    padding: 6px 14px 6px 6px; border-radius: 999px; background: var(--card); border: 1px solid var(--border);
-    box-shadow: var(--shadow); transition: transform .15s ease;
-  }
-  .jump a:hover { transform: translateY(-1px); }
-  .jump img { width: 30px; height: 30px; border-radius: 8px; display: block; }
-
-  /* App cards */
-  main { padding-bottom: 32px; }
-  .app {
-    background: var(--card); border: 1px solid var(--border); border-radius: 22px;
-    box-shadow: var(--shadow); margin: 0 0 28px; overflow: hidden;
-    scroll-margin-top: 16px;
-  }
-  .app-head { display: flex; gap: 20px; align-items: flex-start; padding: 28px 28px 8px; }
-  .app-icon {
-    width: 84px; height: 84px; flex: none; border-radius: 20px; display: block;
-    box-shadow: 0 6px 18px -6px var(--accent-glow);
-  }
-  .app h2 { margin: 2px 0 6px; font-size: 1.55rem; line-height: 1.2; letter-spacing: -0.015em; }
-  .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
-  .tag {
-    font-size: 0.78rem; font-weight: 600; color: var(--muted); background: var(--chip);
-    border-radius: 999px; padding: 3px 10px;
-  }
-  .app p { margin: 0 0 18px; color: var(--muted); max-width: 44rem; }
-  .links { display: flex; flex-wrap: wrap; gap: 10px; }
-  .btn {
-    display: inline-flex; align-items: center; gap: 8px; text-decoration: none; font-weight: 600; font-size: 0.95rem;
-    padding: 10px 18px; border-radius: 11px; background: var(--accent); color: var(--on-accent);
-    transition: filter .15s ease, transform .15s ease;
-  }
-  .btn:hover { filter: brightness(1.08); transform: translateY(-1px); }
-  .btn.secondary { background: transparent; color: var(--text); border: 1px solid var(--border); }
-  .btn.secondary:hover { background: var(--chip); filter: none; }
-  .btn svg { width: 16px; height: 16px; flex: none; }
-  .btn:focus-visible, .jump a:focus-visible, .trailer:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
-
-  /* Media rail: trailer + screenshots */
-  .rail {
-    --h: clamp(260px, 52vw, 380px);
-    display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory;
-    padding: 20px 28px 28px; scrollbar-width: thin; scrollbar-color: var(--border) transparent; overscroll-behavior-x: contain;
-  }
-  .rail > * { flex: none; height: var(--h); scroll-snap-align: start; border-radius: 16px; }
-  .shot {
-    width: calc(var(--h) * 9 / 16); object-fit: cover; display: block;
-    border: 1px solid var(--border); background: var(--chip);
-  }
-  .trailer {
-    position: relative; display: block; width: calc(var(--h) * 16 / 9); max-width: calc(100vw - 72px);
-    overflow: hidden; text-decoration: none; color: #fff; background: #000;
-  }
-  .trailer img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .35s ease; }
-  .trailer:hover img { transform: scale(1.03); }
-  .trailer::after {
-    content: ""; position: absolute; inset: 0;
-    background: linear-gradient(to top, rgba(0,0,0,.65), rgba(0,0,0,0) 45%);
-  }
-  .play {
-    position: absolute; left: 50%; top: 50%; width: 68px; height: 68px; margin: -34px 0 0 -34px; z-index: 1;
-    border-radius: 50%; background: rgba(255,255,255,.95); display: grid; place-items: center;
-    box-shadow: 0 8px 24px rgba(0,0,0,.35); transition: transform .15s ease;
-  }
-  .trailer:hover .play { transform: scale(1.08); }
-  .play svg { width: 26px; height: 26px; margin-left: 4px; fill: #e01e1e; }
-  .trailer-label {
-    position: absolute; left: 16px; bottom: 14px; z-index: 1; font-weight: 600; font-size: 0.95rem;
-    display: inline-flex; align-items: center; gap: 8px;
-  }
-  .trailer-label svg { width: 15px; height: 15px; }
-
-  .app-foot { border-top: 1px solid var(--border); padding: 12px 28px; font-size: 0.85rem; color: var(--muted); }
-  .app-foot a { color: var(--muted); }
-  .app-foot a:hover { color: var(--text); }
-
-  /* Per-app accents */
-  #niospdf { --accent: #1f63c8; --accent-strong: #0a2552; --accent-soft: #e5efff; --accent-glow: rgba(31,99,200,.5); --on-accent: #fff; }
-  #trafficindia { --accent: #e8590c; --accent-strong: #c2410c; --accent-soft: #fff0e3; --accent-glow: rgba(232,89,12,.5); --on-accent: #fff; }
-  @media (prefers-color-scheme: dark) {
-    #niospdf { --accent: #a9c6f0; --accent-strong: #d3e2f8; --accent-soft: #132f55; --on-accent: #0a2552; }
-    #trafficindia { --accent: #ff8a3d; --accent-strong: #ffb27f; --accent-soft: #3a2414; --on-accent: #2a1203; }
-  }
-
-  footer { padding: 8px 0 48px; font-size: 0.85rem; color: var(--muted); display: flex; flex-wrap: wrap; gap: 6px 18px; }
-  footer a { color: var(--muted); }
-
-  @media (max-width: 600px) {
-    .hero { padding: 48px 0 28px; }
-    .app-head { flex-direction: column; gap: 14px; padding: 22px 18px 4px; }
-    .app-icon { width: 68px; height: 68px; border-radius: 16px; }
-    .rail { padding: 16px 18px 22px; gap: 10px; }
-    .trailer { width: calc(100vw - 66px); height: auto; aspect-ratio: 16 / 9; align-self: center; }
-    .app-foot { padding: 12px 18px; }
-    .btn { flex: 1 1 auto; justify-content: center; }
-  }
-  @media (prefers-reduced-motion: reduce) {
-    html { scroll-behavior: auto; }
-    * { transition: none !important; }
-  }
-</style>
+<link rel="stylesheet" href="/assets/site.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="/assets/site.js" defer></script>
 </head>
 <body>
-<header class="hero">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
   <div class="wrap">
-    <h1>Siddharth Pattnaik</h1>
-    <p>Independent app developer. I build focused, carefully made apps for Android, iOS and Windows.</p>
-    <nav class="jump" aria-label="Apps">
-      <a href="#niospdf"><img src="img/niospdf/icon.png" alt="" width="30" height="30">NiosPDF</a>
-      <a href="#trafficindia"><img src="img/trafficindia/icon.webp" alt="" width="30" height="30">Traffic India</a>
-    </nav>
+    <a class="brand" href="/" aria-label="Siddharth Pattnaik, home"><i aria-hidden="true">SP</i><span>Siddharth Pattnaik</span></a>
+    <nav aria-label="Main"><ul><li><a href="/niospdf/">NiosPDF</a></li><li><a href="/trafficindia/">Traffic India</a></li><li><a href="/contact/">Contact</a></li></ul></nav>
   </div>
 </header>
-
-<main class="wrap">
-  <section class="app" id="niospdf" aria-labelledby="niospdf-title">
-    <div class="app-head">
-      <img class="app-icon" src="img/niospdf/icon.png" alt="NiosPDF logo" width="84" height="84">
-      <div>
-        <h2 id="niospdf-title">NiosPDF</h2>
-        <div class="tags"><span class="tag">Windows</span><span class="tag">Android</span><span class="tag">iPhone · iPad</span><span class="tag">Offline · No ads</span></div>
-        <p>An offline-first, privacy-focused PDF workstation: read, edit, OCR, convert office documents, fill forms,
-          sign and organise your library, with an optional on-device AI assistant. On Windows, Word and Excel files
-          open and edit in tabs beside your PDFs.</p>
-        <div class="links">
-          <a class="btn" href="https://apps.microsoft.com/detail/9N03D905JSV6">
-            <svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M1 1h6.5v6.5H1zM8.5 1H15v6.5H8.5zM1 8.5h6.5V15H1zM8.5 8.5H15V15H8.5z"/></svg>
-            Microsoft Store</a>
-          <a class="btn" href="https://play.google.com/store/apps/details?id=com.niospdf.app">
-            <svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M3 1.2v13.6c0 .5.5.8.9.6l11.3-6.8a.7.7 0 0 0 0-1.2L3.9.6C3.5.4 3 .7 3 1.2z"/></svg>
-            Google Play</a>
-          <a class="btn" href="https://apps.apple.com/app/niospdf-pdf-editor-reader/id6838634809">
-            <svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M11.182.008C11.148-.03 9.923.023 8.857 1.18c-1.066 1.156-.902 2.482-.878 2.516s1.52.087 2.475-1.258.762-2.391.728-2.43m3.314 11.733c-.048-.096-2.325-1.234-2.113-3.422s1.675-2.789 1.698-2.854-.597-.79-1.254-1.157a3.7 3.7 0 0 0-1.563-.434c-.108-.003-.483-.095-1.254.116-.508.139-1.653.589-1.968.607-.316.018-1.256-.522-2.267-.665-.647-.125-1.333.131-1.824.328-.49.196-1.422.754-2.074 2.237-.652 1.482-.311 3.83-.067 4.56s.625 1.924 1.273 2.796c.576.984 1.34 1.667 1.659 1.899s1.219.386 1.843.067c.502-.308 1.408-.485 1.766-.472.357.013 1.061.154 1.782.539.571.197 1.111.115 1.652-.105.541-.221 1.324-1.059 2.238-2.758q.52-1.185.473-1.282"/></svg>
-            App Store</a>
-        </div>
+<main id="main">
+<section class="hero">
+  <div class="gl-bg" aria-hidden="true"></div>
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Siddharth Pattnaik · Independent app developer</span>
+      <h1>Focused apps, <span class="grad">carefully made.</span></h1>
+      <p class="lede">I build apps for Android, iOS and Windows: an offline PDF workspace, and a traffic puzzle set on Indian streets.</p>
+      <div class="badges">
+        <a class="btn" href="#apps">See the apps <svg viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+        <a class="btn ghost" href="/contact/">Contact</a>
       </div>
     </div>
-    <div class="rail" role="region" aria-label="NiosPDF trailer and screenshots" tabindex="0">
-      <a class="trailer" href="https://youtu.be/P4FpXg9rXtU" target="_blank" rel="noopener" aria-label="Watch the NiosPDF 2.0 Android trailer on YouTube">
-        <img src="img/niospdf/trailer.webp" alt="" width="960" height="540">
-        <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 4l15 8-15 8z"/></svg></span>
-        <span class="trailer-label" aria-hidden="true">Watch the v2.0 trailer
-          <svg viewBox="0 0 16 16"><path fill="currentColor" d="M9 2h5v5h-1.5V4.6L7.1 10 6 8.9l5.4-5.4H9zM3 4h4v1.5H3.5v7h7V9H12v5H2V4z"/></svg></span>
-      </a>
-      <img class="shot" src="img/niospdf/screen-1.webp" alt="NiosPDF 2.0 Android library with recent documents" width="540" height="960" loading="lazy">
-      <img class="shot" src="img/niospdf/screen-2.webp" alt="NiosPDF 2.0 Android PDF reader" width="540" height="960" loading="lazy">
-      <img class="shot" src="img/niospdf/screen-3.webp" alt="NiosPDF 2.0 annotation tools for pens, highlights, shapes and notes" width="540" height="960" loading="lazy">
-      <img class="shot" src="img/niospdf/screen-4.webp" alt="NiosPDF 2.0 Fill and Sign interface" width="540" height="960" loading="lazy">
-      <img class="shot" src="img/niospdf/screen-5.webp" alt="NiosPDF 2.0 page organiser" width="540" height="960" loading="lazy">
-      <img class="shot" src="img/niospdf/screen-6.webp" alt="NiosPDF 2.0 page text editor" width="540" height="960" loading="lazy">
-      <img class="shot" src="img/niospdf/screen-7.webp" alt="NiosPDF 2.0 PDF tools hub" width="540" height="960" loading="lazy">
-      <img class="shot" src="img/niospdf/screen-8.webp" alt="NiosPDF 2.0 conversion options" width="540" height="960" loading="lazy">
+    <div class="showcase" data-layout="trio"
+         data-a="/img/niospdf/windows/01.webp,/img/niospdf/windows/03.webp,/img/niospdf/windows/07.webp"
+         data-b="/img/trafficindia/android-phone/01.webp,/img/trafficindia/android-phone/03.webp,/img/trafficindia/android-phone/08.webp"
+         data-c="/img/niospdf/iphone/01.webp,/img/niospdf/iphone/03.webp,/img/niospdf/iphone/05.webp">
+      <img src="/img/niospdf/feature.webp" alt="NiosPDF on a Windows laptop" width="1600" height="900" fetchpriority="high">
     </div>
-    <div class="app-foot">
-      Privacy: <a href="/legal/niospdf/privacy-desktop.html">Windows</a> ·
-      <a href="/legal/niospdf/privacy-android.html">Android</a> ·
-      <a href="/legal/niospdf/privacy-ios.html">iOS</a> &nbsp;|&nbsp;
-      <a href="/legal/niospdf/terms.html">Terms of use</a>
-    </div>
-  </section>
+  </div>
+</section>
 
-  <section class="app" id="trafficindia" aria-labelledby="trafficindia-title">
-    <div class="app-head">
-      <img class="app-icon" src="img/trafficindia/icon.webp" alt="Traffic India: Escape the Jam logo" width="84" height="84">
-      <div>
-        <h2 id="trafficindia-title">Traffic India: Escape the Jam</h2>
-        <div class="tags"><span class="tag">Android</span><span class="tag">Puzzle game</span></div>
-        <p>A tap-to-exit traffic puzzle across 13 Indian cities: clear the jam one vehicle at a time, past cows,
-          potholes, baraats and chai breaks.</p>
-        <div class="links">
-          <a class="btn" href="https://play.google.com/store/apps/details?id=in.spattnaik.trafficindia">
-            <svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M3 1.2v13.6c0 .5.5.8.9.6l11.3-6.8a.7.7 0 0 0 0-1.2L3.9.6C3.5.4 3 .7 3 1.2z"/></svg>
-            Google Play</a>
-          <a class="btn secondary" href="https://youtu.be/BoU1d2GlWJ0" target="_blank" rel="noopener">
-            <svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M4 2.5v11l9-5.5z"/></svg>
-            Watch the trailer</a>
-        </div>
-      </div>
+<section id="apps" aria-labelledby="apps-title">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Apps</span>
+      <h2 id="apps-title">Available now</h2>
     </div>
-    <div class="rail" role="region" aria-label="Traffic India trailer and screenshots" tabindex="0">
-      <a class="trailer" href="https://youtu.be/BoU1d2GlWJ0" target="_blank" rel="noopener" aria-label="Watch the Traffic India trailer on YouTube">
-        <img src="img/trafficindia/trailer.webp" alt="" width="640" height="360">
-        <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 4l15 8-15 8z"/></svg></span>
-        <span class="trailer-label" aria-hidden="true">Watch the trailer
-          <svg viewBox="0 0 16 16"><path fill="currentColor" d="M9 2h5v5h-1.5V4.6L7.1 10 6 8.9l5.4-5.4H9zM3 4h4v1.5H3.5v7h7V9H12v5H2V4z"/></svg></span>
-      </a>
-      <img class="shot" src="img/trafficindia/screen-1.webp" alt="Traffic India gameplay: clear the desi jam" width="540" height="960" loading="lazy">
-      <img class="shot" src="img/trafficindia/screen-2.webp" alt="Traffic India city select: 13 cities, 780 levels" width="540" height="960" loading="lazy">
-      <img class="shot" src="img/trafficindia/screen-3.webp" alt="Traffic India level with a cow blocking the road" width="540" height="960" loading="lazy">
-    </div>
-    <div class="app-foot">
-      <a href="/legal/trafficindia/privacy-android.html">Privacy policy</a> &nbsp;|&nbsp;
-      <a href="/legal/trafficindia/terms.html">Terms of use</a>
-    </div>
-  </section>
-</main>
-
-<div class="wrap">
-  <footer>
-    <span>© Siddharth Pattnaik</span>
-    <a href="/legal/">Legal</a>
-    <a href="app-ads.txt">app-ads.txt</a>
-  </footer>
+    <div class="products">
+      <article class="card product reveal" id="niospdf" data-theme="niospdf">
+        <div class="p-body">
+          <div class="p-id"><img src="/img/niospdf/icon.png" alt="" width="60" height="60" loading="lazy"><span class="eyebrow">PDF editor and reader</span></div>
+          <h3><a href="/niospdf/">NiosPDF</a></h3>
+          <p>An offline PDF workspace. Read, edit, annotate, fill, sign, organise and convert on your device, with no account and no ads.</p>
+          <ul class="chips"><li>Windows</li><li>Android</li><li>iPhone · iPad</li></ul>
+          <div class="p-actions">
+            <span class="more" aria-hidden="true">Features and screenshots <svg viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3 8h10M9 4l4 4-4 4"/></svg></span>
+<div class="badges sm">
+  <a class="badge" href="https://apps.microsoft.com/detail/9N03D905JSV6"><img src="/img/badges/microsoft-store.svg" alt="Download from the Microsoft Store" width="161" height="44"></a>
+  <a class="badge gp" href="https://play.google.com/store/apps/details?id=com.niospdf.app"><img src="/img/badges/google-play.png" alt="Get it on Google Play" width="646" height="250"></a>
+  <a class="badge" href="https://apps.apple.com/app/niospdf-pdf-editor-reader/id6838634809"><img src="/img/badges/app-store.svg" alt="Download on the App Store" width="120" height="40"></a>
 </div>
+          </div>
+        </div>
+        <div class="p-media" aria-hidden="true">
+          <img class="m1" src="/img/niospdf/windows/01-sm.webp" alt="" width="800" height="450" loading="lazy" decoding="async">
+          <img class="m2" src="/img/niospdf/iphone/01-sm.webp" alt="" width="450" height="978" loading="lazy" decoding="async">
+        </div>
+      </article>
+      <article class="card product reveal" id="trafficindia" data-theme="trafficindia">
+        <div class="p-body">
+          <div class="p-id"><img src="/img/trafficindia/icon.webp" alt="" width="60" height="60" loading="lazy"><span class="eyebrow">Puzzle game</span></div>
+          <h3><a href="/trafficindia/">Traffic India: Escape the Jam</a></h3>
+          <p>A tap-to-exit traffic puzzle across 13 Indian cities. Clear the jam one vehicle at a time, past cows, potholes, baraats and chai breaks.</p>
+          <ul class="chips"><li>Android</li><li>780 levels</li></ul>
+          <div class="p-actions">
+            <span class="more" aria-hidden="true">Features and screenshots <svg viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3 8h10M9 4l4 4-4 4"/></svg></span>
+<div class="badges sm">
+  <a class="badge gp" href="https://play.google.com/store/apps/details?id=in.spattnaik.trafficindia"><img src="/img/badges/google-play.png" alt="Get it on Google Play" width="646" height="250"></a>
+</div>
+          </div>
+        </div>
+        <div class="p-media fan" aria-hidden="true">
+          <img class="m2" src="/img/trafficindia/android-phone/02-sm.webp" alt="" width="450" height="800" loading="lazy" decoding="async">
+          <img class="m3" src="/img/trafficindia/android-phone/03-sm.webp" alt="" width="450" height="800" loading="lazy" decoding="async">
+          <img class="m1" src="/img/trafficindia/android-phone/01-sm.webp" alt="" width="450" height="800" loading="lazy" decoding="async">
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="soon" aria-labelledby="soon-title" style="padding-top:20px">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">In the works</span>
+      <h2 id="soon-title">Coming soon</h2>
+    </div>
+    <div class="soon">
+      <article class="card reveal">
+        <span class="pill">Coming soon</span>
+        <h3>PicJodo: Photo Collage Maker</h3>
+        <p>A photo and video collage and carousel editor for Android and iOS.</p>
+      </article>
+      <article class="card reveal" style="--d:.08s">
+        <span class="pill">Coming soon</span>
+        <h3>Notification Domino</h3>
+        <p>A chain-reaction puzzle game for Android and iOS.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="hello-title">
+  <div class="wrap">
+    <div class="card cta reveal">
+      <h2 id="hello-title">Questions or feedback?</h2>
+      <p>Email <a href="mailto:support@spattnaik.in">support@spattnaik.in</a>.</p>
+      <div class="badges"><a class="btn" href="/contact/">Contact me <svg viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3 8h10M9 4l4 4-4 4"/></svg></a></div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <span>© Siddharth Pattnaik</span>
+    <nav aria-label="Footer">
+      <a href="/niospdf/">NiosPDF</a>
+      <a href="/trafficindia/">Traffic India</a>
+      <a href="/contact/">Contact</a>
+      <a href="mailto:support@spattnaik.in">support@spattnaik.in</a>
+      <a href="/legal/">Legal</a>
+      <a href="/app-ads.txt">app-ads.txt</a>
+    </nav>
+    <p class="trademarks">Google Play and the Google Play logo are trademarks of Google LLC. Apple, the Apple logo, iPhone and iPad are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc. Microsoft and Windows are trademarks of the Microsoft group of companies.</p>
+  </div>
+</footer>
 </body>
 </html>
