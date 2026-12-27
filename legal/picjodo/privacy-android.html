@@ -9,9 +9,8 @@
 <body>
 
 <h1>Privacy Policy for PicJodo: Photo Collage Maker (Android)</h1>
-<!-- TODO(user): confirm the "Last updated" date below; set it to the day this page is first published. -->
 <p class="meta">Application ID: <code>in.spattnaik.picjodo</code> (Android)<br>
-Last updated: 6 November 2026<br>
+Last updated: 27 December 2026<br>
 See also: <a href="terms.html">Terms of Use</a> &middot; <a href="privacy-ios.html">iOS privacy policy</a></p>
 
 <p>PicJodo: Photo Collage Maker ("the app") is a photo and video collage, carousel and slideshow
@@ -28,8 +27,10 @@ crash-reporting SDK, and it does not ask for your name, email address, contacts,
 microphone or location.</p>
 <p>Third-party services from Google process information as described in section 6. If you contact
 me for support, I receive your email address, your message and anything you choose to attach, such
-as a screenshot or the diagnostic log described in section 4. I use this correspondence only to
+as a screenshot or the problem report described in section 4. I use this correspondence only to
 answer your request and resolve problems. Please do not send passwords or payment-card details.</p>
+<p>To show the festivals of your country first, the app looks at your phone's language, region and
+time zone. This is not your location, and it stays on your phone.</p>
 
 <h2>2. Your photos, videos and music</h2>
 <ul>
@@ -41,10 +42,16 @@ answer your request and resolve problems. Please do not send passwords or paymen
       together with smaller preview copies and thumbnails made from it.</li>
   <li><strong>All editing and rendering happens on your device.</strong> Layouts, text, stickers,
       filters, music mixing and video encoding are processed locally. Nothing is uploaded.</li>
-  <li><strong>Exports go where you choose.</strong> Finished images and videos are saved either to
-      your gallery (the <em>Pictures/PicJodo</em> or <em>Movies/PicJodo</em> folder) or to a folder
-      you pick. Once saved there, they are ordinary files on your device, and other apps you allow
-      to read your media can see them. Sharing them anywhere is up to you.</li>
+  <li><strong>What you save goes to your gallery.</strong> Finished images and videos are saved to
+      the <em>Pictures/PicJodo</em> or <em>Movies/PicJodo</em> folder of your phone. Once saved
+      there, they are ordinary files on your device, and other apps you allow to read your media can
+      see them. Sharing them anywhere is up to you.</li>
+  <li><strong>Sending to other apps.</strong> When you tap an app under "Send to", PicJodo opens that
+      app and hands it the pictures or videos you just saved, for some apps with a short line of text
+      that names PicJodo; for others that line is copied to your clipboard. This happens only when
+      you tap, and from then on the other app's own privacy policy applies. To know which buttons and
+      icons to show, PicJodo asks Android whether any of 16 well-known messaging and social apps is
+      installed. The answer is used on your phone only and is never sent anywhere.</li>
 </ul>
 
 <h2>3. Data stored on your device</h2>
@@ -60,26 +67,29 @@ stays on your device:</p>
       (including its purchase token, used so the same purchase is not processed twice);</li>
   <li>when full-screen ads were last shown, so the app can keep to its limits on how often they
       appear;</li>
-  <li>your preferences, such as light or dark theme and whether you have finished the first-run
-      screens;</li>
+  <li>your preferences and what helps the app remember: theme, language, whose festivals come
+      first, the designs you liked, the app you last sent something to, and which first-run screens
+      and tips you have seen;</li>
   <li>your ad consent choices, stored on the device by Google's User Messaging Platform; and</li>
   <li>a small diagnostic log (see section 4).</li>
 </ul>
 <p><strong>No cloud backup of projects.</strong> Projects, imported media, previews and the app's
 database are deliberately excluded from Android's cloud backup and device-to-device transfer. If
 you uninstall the app, clear its storage or move to a new phone, your projects are not restored.
-Images and videos you have already exported to your gallery or a folder are not affected. Small
+Images and videos you have already saved to your gallery are not affected. Small
 app preferences may still be included in Android's own device backup if you have turned that on.</p>
 
-<h2>4. Diagnostic log (only if you choose to share it)</h2>
+<h2>4. Problem report (only if you choose to send it)</h2>
 <p>To help diagnose problems, the app records a short technical log on your device: timestamps,
 app events (for example "export started" or "import failed"), error codes and error types, and
 random internal identifiers for projects and export jobs. The log is kept in the app's private
 storage, is capped in size (older entries are overwritten) and is never sent automatically.</p>
-<p>If you tap <strong>Settings → Help → Export diagnostic log</strong>, the app writes a redacted
-copy and opens Android's share sheet. You decide whether to send it and to whom. The exported log
-contains the app version, build type, the platform name ("android"), the time it was made and the
-log entries. It does <strong>not</strong> contain file names or paths, text you typed, image or
+<p>If you tap <strong>Settings → Help → Send a problem report</strong>, the app writes a redacted
+copy of this log and opens your own mail app with a message to
+<a href="mailto:support@spattnaik.in">support@spattnaik.in</a>, the report attached. You can read it,
+add what happened, and press Send yourself, or close it without sending. If your phone has no mail
+app, Android's share menu opens instead. The report contains the app version, build type, the
+platform name ("android"), the time it was made and the log entries. It does <strong>not</strong> contain file names or paths, text you typed, image or
 video content, purchase tokens, your advertising ID or other device identifiers. If you send it to
 me, I use it only to investigate your problem.</p>
 
@@ -96,7 +106,9 @@ me, I use it only to investigate your problem.</p>
       only on those older Android versions, so that exports can be saved to your Pictures or Movies
       folder. On Android 10 and later the app declares no storage permission.</li>
   <li><strong>Internet and network state</strong> — to load ads and the consent form, and to talk to
-      Google Play for the "Remove ads" purchase. Editing and exporting work fully offline.</li>
+      Google Play: for the "Remove ads" purchase, for updates, and to download some of the app's own
+      pictures and music after it is installed. Once those are on your phone, making and saving
+      designs works offline.</li>
   <li><strong>Advertising ID and related ad-services permissions</strong> — added by the Google
       Mobile Ads SDK so that ads can be shown and measured (see section 6).</li>
   <li><strong>Google Play billing</strong> — to make and restore the "Remove ads" purchase.</li>
@@ -107,15 +119,16 @@ not request Android's "read all photos and videos" media permissions: you pick i
 <h2>6. Third-party services</h2>
 
 <h3>Google AdMob (advertising) and the User Messaging Platform (consent)</h3>
-<p>PicJodo is free and supported by ads from Google AdMob: a banner on the home and template
-screens, and occasional full-screen ads when you return to the home screen after an editing
+<p>PicJodo is free and supported by ads from Google AdMob: a banner below the pages Designs and My
+projects, and occasional full-screen ads when you return to the home screen after an editing
 session (never during your first session, at least ten minutes apart and at most two a day). Ads
 are never shown over the editor, during an export, or in your exported files. Ad requests are set
 to a maximum content rating suitable for teens and are not marked as directed at children.</p>
 <p>To deliver and measure ads and to prevent fraud, the Google Mobile Ads SDK collects and
-processes information from your device, including the <strong>advertising ID</strong>, IP address
-(from which an approximate location such as country or city can be derived), device model,
-operating-system version, language, app information, and how you interact with ads. The SDK
+processes information from your device, including the <strong>advertising ID</strong> and the app set
+ID, IP address (from which an approximate location such as country or city can be derived), device
+model, operating-system version, language, app information, how you interact with ads, and technical
+performance data such as how quickly the app starts and responds. The SDK
 includes Google Play services components that Google uses for ad delivery, measurement and fraud
 prevention; they do not give the app any location permission. Depending on your choices and your
 region, Google and its advertising partners may use this information to show personalised ads.
@@ -126,7 +139,7 @@ None of your photos, videos, music, project text or exports is shared with Googl
       Messaging Platform before any ad is requested. If you do not consent, ads are not personalised
       or not requested, as your choice and the law require. Editing never depends on your
       choice.</li>
-  <li>You can review or change your choice at any time in <strong>Settings → Privacy → Privacy
+  <li>You can review or change your choice at any time in <strong>Settings → About → Ad privacy
       choices</strong> (shown where a choice is required in your region).</li>
   <li>On any Android device you can reset or delete your advertising ID, or opt out of personalised
       ads, in <em>Settings → Google → Ads</em> (or <em>Settings → Privacy → Ads</em>).</li>
@@ -151,7 +164,7 @@ Payments Privacy Notice</a>.</p>
 <h3>Open-source components</h3>
 <p>The app's editing, rendering and video components (including Flutter and AndroidX Media3) and
 its bundled fonts work entirely on the device and send nothing anywhere. Their licences are listed
-in <strong>Settings → About → Open-source licenses</strong>.</p>
+in <strong>Settings → About → Open-source software</strong>.</p>
 
 <h2>7. Children's privacy</h2>
 <!-- TODO(user): confirm the target-audience decision (PLAN.md §5 proposes 13+, not designed for
@@ -170,7 +183,7 @@ removes it all, and none of it is backed up to the cloud by the app. Exported fi
 you saved them until you delete them. Advertising data is retained by Google under its own
 policies; purchase records are retained by Google under its applicable policies and legal
 obligations.</p>
-<p>Support correspondence, and any diagnostic log you send me, is kept for as long as needed to
+<p>Support correspondence, and any problem report you send me, is kept for as long as needed to
 resolve your request and any related purchase dispute or legal obligation, then deleted when no
 longer needed. You can request its deletion using the contact address below; I may need to retain
 records where required by law.</p>
@@ -179,7 +192,7 @@ records where required by law.</p>
 <ul>
   <li><strong>Delete your data on the device:</strong> delete projects in the app, clear the app's
       storage in Android settings, or uninstall the app.</li>
-  <li><strong>Ad choices:</strong> Settings → Privacy → Privacy choices (where shown), the
+  <li><strong>Ad choices:</strong> Settings → About → Ad privacy choices (where shown), the
       advertising ID controls in Android settings, or buying "Remove ads".</li>
   <li><strong>Notifications:</strong> disable them for the app in Android settings; exports still
       work.</li>
@@ -208,7 +221,7 @@ Google's own SDKs.</p>
 
 <h2>13. Contact</h2>
 <p>Siddharth Pattnaik, India. Questions about this policy or the app can be sent to
-<a href="mailto:sidd.pattnaik@gmail.com">sidd.pattnaik@gmail.com</a>.</p>
+<a href="mailto:support@spattnaik.in">support@spattnaik.in</a>.</p>
 
 <hr>
 <footer><a href="../">All app policies</a> &middot; Published at
