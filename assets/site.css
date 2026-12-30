@@ -13,6 +13,8 @@
 }
 body[data-theme="niospdf"] { --accent: #ff5136; --accent-2: #ffae1a; --accent-ink: #1a0502; --gl1: #d81e0f; --gl2: #ff7a1a; --gl3: #5a0d2a; }
 body[data-theme="trafficindia"] { --accent: #ffb01f; --accent-2: #ff4d8d; --accent-ink: #1c1000; --gl1: #ff7a00; --gl2: #e0218a; --gl3: #1479e0; }
+body[data-theme="picjodo"] { --accent: #ffb800; --accent-2: #37bd98; --accent-ink: #14201c; --gl1: #e09a00; --gl2: #0e6e5c; --gl3: #c8452f; }
+body[data-theme="notificationdomino"] { --accent: #6aa0ff; --accent-2: #35c3b2; --accent-ink: #0a1226; --gl1: #1f5fd6; --gl2: #e0a92a; --gl3: #1c9a8e; }
 
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
@@ -56,7 +58,7 @@ p { margin: 0; }
 .hero::after { content: ""; position: absolute; inset: auto 0 0 0; height: 180px; z-index: -1; background: linear-gradient(to bottom, transparent, var(--bg)); pointer-events: none; }
 .hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr); gap: 36px; align-items: center; }
 .hero h1 { font-size: clamp(2.6rem, 6.2vw, 5rem); margin: 18px 0 20px; }
-.hero h1 .grad { display: inline-block; }
+.hero h1 .grad { display: inline-block; padding-bottom: .16em; margin-bottom: -.16em; } /* room for descenders: the gradient is clipped to this box */
 .hero .lede { font-size: clamp(1.05rem, 1.5vw, 1.25rem); color: var(--muted); max-width: 33rem; }
 .app-id { display: flex; align-items: center; gap: 14px; }
 .app-id img { width: 64px; height: 64px; border-radius: 16px; box-shadow: 0 10px 30px -8px color-mix(in srgb, var(--accent) 70%, transparent); }
@@ -131,14 +133,15 @@ section { padding: 84px 0; position: relative; scroll-margin-top: 40px; }
 .product:hover .p-media.fan .m3 { transform: perspective(1200px) rotateY(-14deg) rotate(7deg) translateX(8px); }
 .product[data-theme="niospdf"] { --accent: #ff5136; --accent-2: #ffae1a; }
 .product[data-theme="trafficindia"] { --accent: #ffb01f; --accent-2: #ff4d8d; }
+.product[data-theme="picjodo"] { --accent: #ffb800; --accent-2: #37bd98; }
+.product[data-theme="notificationdomino"] { --accent: #6aa0ff; --accent-2: #35c3b2; }
 .p-id { display: flex; align-items: center; gap: 14px; }
 .p-id img { width: 60px; height: 60px; border-radius: 15px; }
 
-.soon { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
-.soon .card { padding: 30px; }
-.soon h3 { font-size: 1.35rem; margin: 14px 0 8px; }
-.soon p { color: var(--muted); font-size: .98rem; }
 .pill { display: inline-block; font: 600 .7rem/1 var(--mono); letter-spacing: .14em; text-transform: uppercase; padding: 6px 10px; border-radius: 999px; border: 1px solid var(--border-2); color: var(--muted); }
+.hero .pill, .cta .pill { color: var(--text); background: var(--surface-2); }
+.hero .status { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 24px; }
+.hero .status .chips { margin: 0; }
 
 /* Facts strip */
 .facts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px; background: var(--border); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; }
@@ -168,6 +171,15 @@ section { padding: 84px 0; position: relative; scroll-margin-top: 40px; }
 .play svg { width: 26px; height: 26px; margin-left: 4px; fill: #fff; }
 .video figcaption { margin-top: 14px; color: var(--muted); font-size: .95rem; }
 .video figcaption b { color: var(--text); font-weight: 650; }
+
+/* Upright video (YouTube Shorts) beside its text */
+.watch { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 360px); gap: 40px 72px; align-items: center; }
+.watch .sec-head { margin-bottom: 0; }
+.watch ol { list-style: none; counter-reset: step; margin: 30px 0 0; padding: 0; display: grid; gap: 18px; max-width: 34rem; }
+.watch li { counter-increment: step; display: grid; grid-template-columns: 34px 1fr; gap: 14px; color: var(--muted); }
+.watch li::before { content: counter(step); width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; font: 650 .92rem/1 var(--display); color: var(--accent); border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent); }
+.watch li b { display: block; color: var(--text); font-weight: 650; }
+.watch .video-frame { aspect-ratio: 9 / 16; }
 
 /* Screenshot tabs and galleries */
 .tabs { display: flex; gap: 6px; overflow-x: auto; padding: 5px; margin: 0 0 26px; width: fit-content; max-width: 100%; border: 1px solid var(--border); border-radius: 999px; background: var(--surface); scrollbar-width: none; }
@@ -202,8 +214,9 @@ section { padding: 84px 0; position: relative; scroll-margin-top: 40px; }
 .lightbox button svg { width: 18px; height: 18px; }
 .lb-close { top: 14px; right: 14px; } .lb-prev { left: 14px; top: calc(50% - 23px); } .lb-next { right: 14px; top: calc(50% - 23px); }
 
-/* Cities (Traffic India) */
+/* Card lists: cities (Traffic India), occasions (PicJodo), places (Notification Domino) */
 .regions { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+.regions.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .regions .card { padding: 26px; }
 .regions h3 { font-size: 1.05rem; color: var(--accent); letter-spacing: 0; }
 .regions ul { list-style: none; padding: 0; margin: 14px 0 0; }
@@ -245,6 +258,8 @@ footer.site a:hover { color: var(--text); }
   .product .p-media { order: -1; min-height: 0; aspect-ratio: 16 / 10; }
   .features { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .facts, .regions { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .watch { gap: 36px; }
+  .nav .wide { display: none; } /* still linked from the home page and every footer */
   .g-nav { display: none !important; }
 }
 @media (max-width: 640px) {
@@ -254,7 +269,8 @@ footer.site a:hover { color: var(--text); }
   .brand span { display: none; }
   .nav li a { padding: 8px 10px; }
   .p-body { padding: 28px 22px 30px; }
-  .features, .videos, .soon { grid-template-columns: 1fr; }
+  .features, .videos, .watch, .regions.three { grid-template-columns: 1fr; }
+  .watch .video { width: min(100%, 340px); margin-inline: auto; }
   .gallery { --h: 420px; } .gallery.land { --h: 210px; }
   .badge img { height: 44px; } .badge.gp img { height: 65.5px; margin: -10.7px; }
   .lightbox figure { padding: 64px 10px 20px; }
