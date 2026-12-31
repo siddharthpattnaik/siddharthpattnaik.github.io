@@ -12,144 +12,74 @@
 <meta property="og:url" content="https://siddharthpattnaik.github.io/">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#06070b">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121212" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2316181d'/%3E%3Ctext x='32' y='42' font-family='system-ui,sans-serif' font-size='26' font-weight='700' fill='%23fff' text-anchor='middle'%3ESP%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="/assets/site.css">
 <script>document.documentElement.classList.add('js')</script>
-<script src="/assets/site.js" defer></script>
+<script src="/assets/site.js" defer onerror="document.documentElement.classList.remove('js')"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="nav">
   <div class="wrap">
-    <a class="brand" href="/" aria-label="Siddharth Pattnaik, home"><i aria-hidden="true">SP</i><span>Siddharth Pattnaik</span></a>
-    <nav aria-label="Main"><ul><li><a href="/niospdf/">NiosPDF</a></li><li><a href="/trafficindia/">Traffic India</a></li><li class="wide"><a href="/picjodo/">PicJodo</a></li><li class="wide"><a href="/notificationdomino/">Notification Domino</a></li><li><a href="/contact/">Contact</a></li></ul></nav>
+    <a class="brand" href="/">Siddharth Pattnaik</a>
+    <nav aria-label="Main"><ul>
+      <li class="narrow"><a href="/#apps">Apps</a></li>
+      <li class="wide"><a href="/niospdf/">NiosPDF</a></li>
+      <li class="wide"><a href="/trafficindia/">Traffic India</a></li>
+      <li class="wide"><a href="/picjodo/">PicJodo</a></li>
+      <li class="wide"><a href="/notificationdomino/">Notification Domino</a></li>
+      <li><a href="/contact/">Contact</a></li>
+    </ul></nav>
   </div>
 </header>
-<main id="main">
-<section class="hero">
-  <div class="gl-bg" aria-hidden="true"></div>
-  <div class="wrap hero-grid">
+<main id="main" class="wrap">
+<div class="page-head"><h1>Apps for Windows, Android and iOS</h1></div>
+<section id="apps" aria-label="Apps">
+  <article class="app" id="niospdf">
     <div>
-      <span class="eyebrow">Siddharth Pattnaik · Independent app developer</span>
-      <h1>Focused apps, <span class="grad">carefully made.</span></h1>
-      <p class="lede">I build apps for Android, iOS and Windows: an offline PDF workspace, and a traffic puzzle set on Indian streets. A photo collage maker and a logic puzzle game are on the way.</p>
+      <div class="app-id"><img src="/img/niospdf/icon.png" alt="" width="64" height="64"><h2>NiosPDF</h2></div>
+      <p>Read, edit, sign and convert PDFs on your own device. No account and no ads.</p>
       <div class="badges">
-        <a class="btn" href="#apps">See the apps <svg viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3 8h10M9 4l4 4-4 4"/></svg></a>
-        <a class="btn ghost" href="/contact/">Contact</a>
+        <a class="badge" href="https://apps.microsoft.com/detail/9N03D905JSV6"><img src="/img/badges/microsoft-store.svg" alt="Download from the Microsoft Store" width="161" height="44"></a>
+        <a class="badge gp" href="https://play.google.com/store/apps/details?id=com.niospdf.app"><img src="/img/badges/google-play.png" alt="Get it on Google Play" width="646" height="250"></a>
+        <a class="badge" href="https://apps.apple.com/app/niospdf-pdf-editor-reader/id6838634809"><img src="/img/badges/app-store.svg" alt="Download on the App Store" width="120" height="40"></a>
       </div>
+      <a class="view" href="/niospdf/">View NiosPDF</a>
     </div>
-    <div class="showcase" data-layout="trio"
-         data-a="/img/niospdf/windows/01.webp,/img/niospdf/windows/03.webp,/img/niospdf/windows/07.webp"
-         data-b="/img/trafficindia/android-phone/01.webp,/img/trafficindia/android-phone/03.webp,/img/trafficindia/android-phone/08.webp"
-         data-c="/img/niospdf/iphone/01.webp,/img/niospdf/iphone/03.webp,/img/niospdf/iphone/05.webp">
-      <img src="/img/niospdf/feature.webp" alt="NiosPDF on a Windows laptop" width="1600" height="900" fetchpriority="high">
+    <picture>
+      <source srcset="/img/niospdf/windows/read-dark-sm.webp 800w, /img/niospdf/windows/read-dark.webp 1600w" sizes="(max-width: 720px) 100vw, 558px" media="(prefers-color-scheme: dark)">
+      <img class="pic shot" src="/img/niospdf/windows/read-light-sm.webp" srcset="/img/niospdf/windows/read-light-sm.webp 800w, /img/niospdf/windows/read-light.webp 1600w" sizes="(max-width: 720px) 100vw, 558px" alt="" width="800" height="500">
+    </picture>
+  </article>
+  <article class="app" id="trafficindia">
+    <div>
+      <div class="app-id"><img src="/img/trafficindia/icon.webp" alt="" width="64" height="64"><h2>Traffic India: Escape the Jam</h2></div>
+      <p>A puzzle game set in 13 Indian cities. Send each vehicle off in the right order to clear the jam.</p>
+      <div class="badges">
+        <a class="badge gp" href="https://play.google.com/store/apps/details?id=in.spattnaik.trafficindia"><img src="/img/badges/google-play.png" alt="Get it on Google Play" width="646" height="250"></a>
+      </div>
+      <a class="view" href="/trafficindia/">View Traffic India</a>
     </div>
-  </div>
+    <img class="pic" src="/img/trafficindia/feature.webp" alt="" width="1024" height="500">
+  </article>
 </section>
-
-<section id="apps" aria-labelledby="apps-title">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="eyebrow">Apps</span>
-      <h2 id="apps-title">Available now</h2>
-    </div>
-    <div class="products">
-      <article class="card product reveal" id="niospdf" data-theme="niospdf">
-        <div class="p-body">
-          <div class="p-id"><img src="/img/niospdf/icon.png" alt="" width="60" height="60" loading="lazy"><span class="eyebrow">PDF editor and reader</span></div>
-          <h3><a href="/niospdf/">NiosPDF</a></h3>
-          <p>An offline PDF workspace. Read, edit, annotate, fill, sign, organise and convert on your device, with no account and no ads.</p>
-          <ul class="chips"><li>Windows</li><li>Android</li><li>iPhone · iPad</li></ul>
-          <div class="p-actions">
-            <span class="more" aria-hidden="true">Features and screenshots <svg viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3 8h10M9 4l4 4-4 4"/></svg></span>
-<div class="badges sm">
-  <a class="badge" href="https://apps.microsoft.com/detail/9N03D905JSV6"><img src="/img/badges/microsoft-store.svg" alt="Download from the Microsoft Store" width="161" height="44"></a>
-  <a class="badge gp" href="https://play.google.com/store/apps/details?id=com.niospdf.app"><img src="/img/badges/google-play.png" alt="Get it on Google Play" width="646" height="250"></a>
-  <a class="badge" href="https://apps.apple.com/app/niospdf-pdf-editor-reader/id6838634809"><img src="/img/badges/app-store.svg" alt="Download on the App Store" width="120" height="40"></a>
-</div>
-          </div>
-        </div>
-        <div class="p-media" aria-hidden="true">
-          <img class="m1" src="/img/niospdf/windows/01-sm.webp" alt="" width="800" height="450" loading="lazy" decoding="async">
-          <img class="m2" src="/img/niospdf/iphone/01-sm.webp" alt="" width="450" height="978" loading="lazy" decoding="async">
-        </div>
-      </article>
-      <article class="card product reveal" id="trafficindia" data-theme="trafficindia">
-        <div class="p-body">
-          <div class="p-id"><img src="/img/trafficindia/icon.webp" alt="" width="60" height="60" loading="lazy"><span class="eyebrow">Puzzle game</span></div>
-          <h3><a href="/trafficindia/">Traffic India: Escape the Jam</a></h3>
-          <p>A tap-to-exit traffic puzzle across 13 Indian cities. Clear the jam one vehicle at a time, past cows, potholes, baraats and chai breaks.</p>
-          <ul class="chips"><li>Android</li><li>780 levels</li></ul>
-          <div class="p-actions">
-            <span class="more" aria-hidden="true">Features and screenshots <svg viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3 8h10M9 4l4 4-4 4"/></svg></span>
-<div class="badges sm">
-  <a class="badge gp" href="https://play.google.com/store/apps/details?id=in.spattnaik.trafficindia"><img src="/img/badges/google-play.png" alt="Get it on Google Play" width="646" height="250"></a>
-</div>
-          </div>
-        </div>
-        <div class="p-media fan" aria-hidden="true">
-          <img class="m2" src="/img/trafficindia/android-phone/02-sm.webp" alt="" width="450" height="800" loading="lazy" decoding="async">
-          <img class="m3" src="/img/trafficindia/android-phone/03-sm.webp" alt="" width="450" height="800" loading="lazy" decoding="async">
-          <img class="m1" src="/img/trafficindia/android-phone/01-sm.webp" alt="" width="450" height="800" loading="lazy" decoding="async">
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section id="soon" aria-labelledby="soon-title" style="padding-top:20px">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="eyebrow">In the works</span>
-      <h2 id="soon-title">Coming soon</h2>
-    </div>
-    <div class="products">
-      <article class="card product reveal" id="picjodo" data-theme="picjodo">
-        <div class="p-body">
-          <div class="p-id"><img src="/img/picjodo/icon.webp" alt="" width="60" height="60" loading="lazy"><span class="eyebrow">Photo collage maker</span></div>
-          <h3><a href="/picjodo/">PicJodo: Photo Collage Maker</a></h3>
-          <p>Pick a few photos and see them in ready-made designs for birthdays, weddings, trips and festivals. Change the words, add stickers, then save it or send it.</p>
-          <ul class="chips"><li>Android</li><li>iPhone · iPad</li><li>1,700+ designs</li></ul>
-          <div class="p-actions">
-            <span class="more" aria-hidden="true">Video and screenshots <svg viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3 8h10M9 4l4 4-4 4"/></svg></span>
-            <span class="pill">Coming soon</span>
-          </div>
-        </div>
-        <div class="p-media fan" aria-hidden="true">
-          <img class="m2" src="/img/picjodo/android-phone/02-sm.webp" alt="" width="450" height="800" loading="lazy" decoding="async">
-          <img class="m3" src="/img/picjodo/android-phone/03-sm.webp" alt="" width="450" height="800" loading="lazy" decoding="async">
-          <img class="m1" src="/img/picjodo/android-phone/01-sm.webp" alt="" width="450" height="800" loading="lazy" decoding="async">
-        </div>
-      </article>
-      <article class="card product reveal" id="notificationdomino" data-theme="notificationdomino">
-        <div class="p-body">
-          <div class="p-id"><img src="/img/notificationdomino/icon.webp" alt="" width="60" height="60" loading="lazy"><span class="eyebrow">Logic puzzle game</span></div>
-          <h3><a href="/notificationdomino/">Notification Domino</a></h3>
-          <p>You never move anyone. Send one pretend notification to one person, and watch the whole room change its plans.</p>
-          <ul class="chips"><li>Android</li><li>iPhone · iPad</li><li>39 puzzles</li></ul>
-          <div class="p-actions">
-            <span class="more" aria-hidden="true">Video and screenshots <svg viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3 8h10M9 4l4 4-4 4"/></svg></span>
-            <span class="pill">Coming soon</span>
-          </div>
-        </div>
-        <div class="p-media fan" aria-hidden="true">
-          <img class="m2" src="/img/notificationdomino/android-phone/02-sm.webp" alt="" width="450" height="800" loading="lazy" decoding="async">
-          <img class="m3" src="/img/notificationdomino/android-phone/03-sm.webp" alt="" width="450" height="800" loading="lazy" decoding="async">
-          <img class="m1" src="/img/notificationdomino/android-phone/01-sm.webp" alt="" width="450" height="800" loading="lazy" decoding="async">
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section aria-labelledby="hello-title">
-  <div class="wrap">
-    <div class="card cta reveal">
-      <h2 id="hello-title">Questions or feedback?</h2>
-      <p>Email <a href="mailto:support@spattnaik.in">support@spattnaik.in</a>.</p>
-      <div class="badges"><a class="btn" href="/contact/">Contact me <svg viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3 8h10M9 4l4 4-4 4"/></svg></a></div>
-    </div>
+<section id="soon" aria-labelledby="soon-title">
+  <h2 id="soon-title">Coming soon</h2>
+  <div class="soon">
+    <article class="app" id="picjodo">
+      <img class="pic" src="/img/picjodo/feature.webp" alt="" width="1024" height="500" loading="lazy">
+      <div class="app-id"><img src="/img/picjodo/icon.webp" alt="" width="64" height="64" loading="lazy"><h3>PicJodo: Photo Collage Maker</h3></div>
+      <p>Put your photos into ready-made designs for birthdays, weddings, trips and festivals. For Android, iPhone and iPad.</p>
+      <a class="view" href="/picjodo/">View PicJodo</a>
+    </article>
+    <article class="app" id="notificationdomino">
+      <img class="pic" src="/img/notificationdomino/feature.webp" alt="" width="1024" height="500" loading="lazy">
+      <div class="app-id"><img src="/img/notificationdomino/icon.webp" alt="" width="64" height="64" loading="lazy"><h3>Notification Domino</h3></div>
+      <p>A logic puzzle game. Send one pretend notification to one person and watch everyone change their plans. For Android, iPhone and iPad.</p>
+      <a class="view" href="/notificationdomino/">View Notification Domino</a>
+    </article>
   </div>
 </section>
 </main>
@@ -157,14 +87,8 @@
   <div class="wrap">
     <span>© Siddharth Pattnaik</span>
     <nav aria-label="Footer">
-      <a href="/niospdf/">NiosPDF</a>
-      <a href="/trafficindia/">Traffic India</a>
-      <a href="/picjodo/">PicJodo</a>
-      <a href="/notificationdomino/">Notification Domino</a>
       <a href="/contact/">Contact</a>
-      <a href="mailto:support@spattnaik.in">support@spattnaik.in</a>
-      <a href="/legal/">Legal</a>
-      <a href="/app-ads.txt">app-ads.txt</a>
+      <a href="/legal/">Privacy and terms</a>
     </nav>
     <p class="trademarks">Google Play and the Google Play logo are trademarks of Google LLC. Apple, the Apple logo, iPhone and iPad are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc. Microsoft and Windows are trademarks of the Microsoft group of companies.</p>
   </div>

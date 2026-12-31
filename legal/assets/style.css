@@ -22,15 +22,11 @@ a { color: #0b5cd5; }
 hr { border: 0; border-top: 1px solid #e5e5e5; margin: 2.5rem 0 1.5rem; }
 footer { color: #666; font-size: .875rem; }
 
-.apps { list-style: none; padding: 0; }
-.apps li { margin: .9rem 0; }
-.apps a { font-weight: 600; text-decoration: none; }
-.apps a:hover { text-decoration: underline; }
-.apps span { display: block; color: #666; font-weight: 400; font-size: .9rem; }
+.apps { list-style: none; padding: 0; margin: 0; }
 
 @media (prefers-color-scheme: dark) {
   body { color: #e6e6e6; background: #121212; }
-  .meta, footer, .apps span { color: #a0a0a0; }
+  .meta, footer { color: #a0a0a0; }
   code { background: #262626; }
   a { color: #6fa8ff; }
   hr { border-top-color: #2e2e2e; }

@@ -12,47 +12,45 @@
 <meta property="og:url" content="https://siddharthpattnaik.github.io/contact/">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#06070b">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121212" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2316181d'/%3E%3Ctext x='32' y='42' font-family='system-ui,sans-serif' font-size='26' font-weight='700' fill='%23fff' text-anchor='middle'%3ESP%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="/assets/site.css">
 <script>document.documentElement.classList.add('js')</script>
-<script src="/assets/site.js" defer></script>
+<script src="/assets/site.js" defer onerror="document.documentElement.classList.remove('js')"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="nav">
   <div class="wrap">
-    <a class="brand" href="/" aria-label="Siddharth Pattnaik, home"><i aria-hidden="true">SP</i><span>Siddharth Pattnaik</span></a>
-    <nav aria-label="Main"><ul><li><a href="/niospdf/">NiosPDF</a></li><li><a href="/trafficindia/">Traffic India</a></li><li class="wide"><a href="/picjodo/">PicJodo</a></li><li class="wide"><a href="/notificationdomino/">Notification Domino</a></li><li><a href="/contact/" aria-current="page">Contact</a></li></ul></nav>
+    <a class="brand" href="/">Siddharth Pattnaik</a>
+    <nav aria-label="Main"><ul>
+      <li class="narrow"><a href="/#apps">Apps</a></li>
+      <li class="wide"><a href="/niospdf/">NiosPDF</a></li>
+      <li class="wide"><a href="/trafficindia/">Traffic India</a></li>
+      <li class="wide"><a href="/picjodo/">PicJodo</a></li>
+      <li class="wide"><a href="/notificationdomino/">Notification Domino</a></li>
+      <li><a href="/contact/" aria-current="page">Contact</a></li>
+    </ul></nav>
   </div>
 </header>
-<main id="main">
-<section class="hero contact">
-  <div class="gl-bg" aria-hidden="true"></div>
-  <div class="wrap">
-    <span class="eyebrow">Contact</span>
-    <h1 style="margin:18px 0 20px">Get in <span class="grad">touch.</span></h1>
-    <p class="lede" style="margin-inline:auto">Questions, feedback or a bug to report in one of my apps? Email me.</p>
+<main id="main" class="wrap">
+<div class="plain">
+  <h1>Contact</h1>
+  <p>Email me with a question, an idea or a problem in one of my apps.</p>
+  <div class="actions">
     <a class="mail" href="mailto:support@spattnaik.in">support@spattnaik.in</a>
-    <div class="contact-actions">
-      <a class="btn" href="mailto:support@spattnaik.in">Write an email <svg viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3 8h10M9 4l4 4-4 4"/></svg></a>
-      <button class="btn ghost" type="button" data-copy="support@spattnaik.in"><span>Copy address</span></button>
-    </div>
+    <button class="btn outline" type="button" data-copy="support@spattnaik.in" hidden>Copy address</button>
+    <span role="status"></span>
   </div>
-</section>
+</div>
 </main>
 <footer class="site">
   <div class="wrap">
     <span>© Siddharth Pattnaik</span>
     <nav aria-label="Footer">
-      <a href="/niospdf/">NiosPDF</a>
-      <a href="/trafficindia/">Traffic India</a>
-      <a href="/picjodo/">PicJodo</a>
-      <a href="/notificationdomino/">Notification Domino</a>
       <a href="/contact/">Contact</a>
-      <a href="mailto:support@spattnaik.in">support@spattnaik.in</a>
-      <a href="/legal/">Legal</a>
-      <a href="/app-ads.txt">app-ads.txt</a>
+      <a href="/legal/">Privacy and terms</a>
     </nav>
   </div>
 </footer>
