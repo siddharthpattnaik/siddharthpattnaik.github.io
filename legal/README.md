@@ -2,7 +2,7 @@
 
 Public policy pages for my published apps, served by GitHub Pages.
 
-Live at <https://siddharthpattnaik.github.io/legal/>
+Live at <https://spattnaik.in/legal/>
 
 These pages live in the `legal/` directory of the `siddharthpattnaik.github.io` repository. No app source lives here.
 
@@ -44,7 +44,7 @@ notificationdomino/    Notification Domino (Android and iOS; offline puzzle game
    A policy that overstates privacy is itself a Play policy violation.
 4. Add a `<section>` with its documents in `index.html`.
 5. Commit and push. The page is live within a minute or two at
-   `https://siddharthpattnaik.github.io/legal/<app-slug>/privacy-<platform>.html`.
+   `https://spattnaik.in/legal/<app-slug>/privacy-<platform>.html`.
 6. Paste that URL into Play Console → **Policy → App content → Privacy policy**, and make sure
    the **Data safety** form says the same thing.
 
