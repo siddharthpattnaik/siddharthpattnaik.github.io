@@ -1,7 +1,8 @@
 # How this site should look and read
 
 The underscore in the folder name keeps this file off the published site, as with `legal/_template`.
-`/legal/` has its own small stylesheet and shares the neutrals and link blue below.
+The policies and terms in `/legal/` have their own small stylesheet, which shares the neutrals and link blue
+below. Their index, `/legal/`, uses the site's.
 
 ## What it is for
 
@@ -48,7 +49,7 @@ All of them are custom properties at the top of `assets/site.css`.
 
 Page paths and these anchors are linked from shipped apps and store listings: `/#niospdf`, `/#trafficindia`,
 `/#picjodo`, `/#notificationdomino`, everything in `/legal/`, and `/app-ads.txt`. A device tab has its own
-address too, such as `/niospdf/#panel-iphone`.
+address too, such as `/niospdf/#panel-iphone`; without one, the page opens on the visitor's own device.
 
 ## Where this comes from
 

@@ -10,7 +10,7 @@ These pages live in the `legal/` directory of the `siddharthpattnaik.github.io` 
 
 ```
 index.html            list of apps, linking to each policy
-assets/style.css      shared styling for every page
+assets/style.css      shared styling for every policy (index.html uses /assets/site.css)
 _template/            starting point for a new app (not linked from index.html)
 niospdf/               NiosPDF, one privacy page per platform
   privacy-android.html
@@ -42,7 +42,7 @@ notificationdomino/    Notification Domino (Android and iOS; offline puzzle game
 3. Delete or rewrite any claim in the template that is not true of that app. The template
    assumes an offline, on-device app with no accounts, ads, analytics or crash reporting.
    A policy that overstates privacy is itself a Play policy violation.
-4. Add a heading and a list of its documents in `index.html`.
+4. Add a `<section>` with its documents in `index.html`.
 5. Commit and push. The page is live within a minute or two at
    `https://siddharthpattnaik.github.io/legal/<app-slug>/privacy-<platform>.html`.
 6. Paste that URL into Play Console → **Policy → App content → Privacy policy**, and make sure

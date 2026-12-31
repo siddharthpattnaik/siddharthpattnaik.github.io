@@ -10,6 +10,16 @@
     if (modified(e)) open(href, '_blank', 'noopener'); else location.assign(href);
   }));
 
+  // The visitor's own device, so a phone does not open on pictures of a desktop
+  const device = () => {
+    const ua = navigator.userAgent;
+    if (/iPhone|iPod/.test(ua)) return 'iphone';
+    if (/iPad/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)) return 'ipad';
+    if (/CrOS/.test(ua)) return 'chromebook';
+    if (/Android/.test(ua)) return /Mobile/.test(ua) ? 'android-phone' : 'android-tablet';
+    return 'windows';
+  };
+
   // Device tabs. The address names the open one (#panel-iphone), so it survives a refresh and can be shared.
   $$('[data-tabs]').forEach((root) => {
     const list = root.querySelector('.tabs'), tabs = $$('button', list), panels = $$('.panel', root);
@@ -35,7 +45,7 @@
     });
     addEventListener('hashchange', () => { const i = fromAddress(); if (i >= 0) { select(i); root.scrollIntoView(); } });
     const start = fromAddress();
-    select(Math.max(start, 0));
+    select(start >= 0 ? start : Math.max(panels.findIndex((p) => p.id === 'panel-' + device()), 0));
     if (start >= 0) root.scrollIntoView();
   });
 

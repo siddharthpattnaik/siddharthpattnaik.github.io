@@ -1,4 +1,4 @@
-/* Site pages. The reasons are in _design/DESIGN.md; /legal/ has its own stylesheet. */
+/* Site pages, and the index of /legal/. The reasons are in _design/DESIGN.md; the policies have their own stylesheet. */
 :root {
   color-scheme: light dark;
   --bg: #fff; --soft: #f5f5f5; --text: #1a1a1a; --muted: #5c5c5c; --line: #e5e5e5; --control: #858585;
@@ -21,7 +21,7 @@
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
 html { -webkit-text-size-adjust: 100%; }
-body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.55 var(--font); }
+body { display: flex; flex-direction: column; min-height: 100dvh; margin: 0; background: var(--bg); color: var(--text); font: 16px/1.55 var(--font); }
 h1, h2, h3, p, ul, ol, figure { margin: 0; }
 ul, ol { padding: 0; list-style: none; }
 h1, h2, h3 { font-weight: 600; line-height: 1.2; text-wrap: balance; }
@@ -32,7 +32,9 @@ img { display: block; max-width: 100%; height: auto; }
 p { text-wrap: pretty; }
 a { color: var(--accent); text-underline-offset: 3px; }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
-.wrap { width: min(1180px, 100% - 48px); margin-inline: auto; }
+main { flex: 1 0 auto; }
+.wrap { --gutter: 24px; width: min(1180px, 100% - 2 * var(--gutter)); margin-inline: auto; }
+.keep { display: inline-block; }
 .muted { color: var(--muted); }
 .small { font-size: 14px; color: var(--muted); }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
@@ -94,9 +96,12 @@ section[id] { scroll-margin-top: 24px; }
 .split { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 24px 40px; padding-top: 64px; }
 .split h2 { font-size: 20px; }
 .features { display: grid; grid-template-columns: 1fr 1fr; gap: 24px 40px; }
-.features p { color: var(--muted); }
 .lists { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 24px 40px; }
 .intro { max-width: 42rem; margin-bottom: 24px; }
+/* Privacy and terms */
+.policies { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 40px 24px; }
+.policies h2 { font-size: 20px; margin-bottom: 8px; }
+.policies a { display: inline-block; padding: 4px 0; }
 .links { display: flex; flex-wrap: wrap; gap: 8px 24px; }
 
 /* Screenshots */
@@ -122,7 +127,8 @@ section[id] { scroll-margin-top: 24px; }
 .round svg { width: 16px; height: 16px; }
 .g-nav { display: none; position: absolute; top: calc(50% - 30px); }
 .js .g-nav { display: grid; }
-.g-nav.prev { left: -22px; } .g-nav.next { right: -22px; }
+.g-nav.prev { left: 16px; } .g-nav.next { right: 16px; }
+@media (hover: none) { .js .g-nav { display: none; } } /* swipe instead */
 .g-nav[disabled] { visibility: hidden; }
 
 /* Screenshot viewer */
@@ -139,13 +145,13 @@ section[id] { scroll-margin-top: 24px; }
 .video-frame img { width: 100%; height: 100%; object-fit: cover; }
 .video-frame iframe { width: 100%; height: 100%; border: 0; }
 .video-frame:focus-visible { border-radius: var(--r); }
-.play { position: absolute; left: 16px; bottom: 16px; width: 56px; height: 56px; display: grid; place-items: center; border-radius: 50%; background: rgba(0,0,0,.75); }
-.play svg { width: 24px; height: 24px; margin-left: 4px; fill: #fff; }
-.video-frame:hover .play { background: #000; }
+.play { position: absolute; right: 16px; bottom: 16px; width: 56px; height: 56px; display: grid; place-items: center; border-radius: 50%; background: #fff; color: #1a1a1a; box-shadow: 0 0 0 1px rgba(0,0,0,.25); }
+.play svg { width: 24px; height: 24px; margin-left: 4px; fill: currentColor; }
+.video-frame:hover .play { background: #1a1a1a; color: #fff; }
 .video figcaption { margin-top: 8px; }
 .js [data-copy][hidden] { display: inline-flex !important; } /* holds its space until the script has run */
 /* an upright trailer runs beside the steps and the features */
-.beside-video { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 0 64px; align-items: start; }
+.beside-video { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 0 64px; align-items: start; }
 .beside-video #trailer { grid-area: 1 / 2 / span 2; padding-top: 64px; }
 .beside-video .video-frame { aspect-ratio: 9 / 16; }
 .beside-video .features { grid-template-columns: 1fr; }
@@ -162,26 +168,31 @@ section[id] { scroll-margin-top: 24px; }
   .app-head { gap: 16px; grid-template-columns: 1fr; }
   .app { gap: 24px 40px; }
   .split { grid-template-columns: 1fr; padding-top: 40px; }
-  .beside-video { gap: 0 40px; }
+  .beside-video { grid-template-columns: minmax(0, 1fr) 300px; gap: 0 40px; }
   .beside-video #trailer { padding-top: 40px; }
-  .g-nav { display: none !important; } /* swipe instead */
+  /* strips run to the edge of the screen, so it is plain that they scroll */
+  .tabs, .gallery { margin-inline: calc(-1 * var(--gutter)); padding-inline: var(--gutter); scroll-padding-inline: var(--gutter); }
+  .g-nav.prev { left: 0; } .g-nav.next { right: 0; }
 }
 @media (max-width: 720px) {
   h1 { font-size: 28px; }
   h2 { font-size: 20px; }
-  .wrap { width: calc(100% - 32px); }
+  .wrap { --gutter: 16px; }
   .nav .wide { display: none; }
   .nav .narrow { display: block; }
   .page-head { padding: 8px 0 24px; }
   .app { grid-template-columns: 1fr; padding: 24px 0; }
   .soon, .features, .videos { grid-template-columns: 1fr; }
+  .soon .app { display: grid; gap: 0; }
+  .soon .pic { order: 1; margin-top: 24px; } /* text, then picture, as in the rows above */
+  .soon .app-id { margin-top: 0; }
   .app-head { padding: 8px 0 24px; }
   .app-head .app-id img { width: 64px; height: 64px; border-radius: 14px; }
   .badges { gap: 8px; }
   .badge img { height: 40px; } .badge.gp { width: 134px; height: 40px; } .badge.gp img { height: 59.5px; margin: -9.75px; }
   .gallery { --h: 400px; } .gallery.land { --h: 210px; }
   .beside-video { grid-template-columns: 1fr; }
-  .beside-video #trailer { grid-area: auto; padding-top: 24px; max-width: 300px; }
+  .beside-video #trailer { grid-area: auto; padding-top: 24px; width: min(100%, 300px); justify-self: center; }
   .mail { font-size: 20px; }
   .lightbox figure { padding: 64px 16px 72px; }
   .lb-prev, .lb-next { top: auto; bottom: 16px; }
